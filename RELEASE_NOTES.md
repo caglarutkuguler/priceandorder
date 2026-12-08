@@ -2,6 +2,19 @@
 
 _Only customer-relevant changes are listed. Internal refactoring, tests and housekeeping are omitted._
 
+## 2.1.7
+
+### Improved
+- The quote form uses the theme's own form styles (form-control, form-check, alert, card, btn btn-primary) in the side block and in the floating dialog, so it matches Classic, Hummingbird and their child themes. The module no longer sets its own red accent, borders or fonts; the floating button is the theme's primary button
+- The urgency choice is a proper group with a caption (fieldset / legend), and every radio button and checkbox has its own label
+- Name, e-mail, phone, address, town and destination fields tell the browser what they hold (`autocomplete`); e-mail, phone and quantity open the matching keyboard on phones
+- Each field is checked before sending; the message appears right under the field, is announced to screen readers and moves the focus to the first field to correct. The server now also answers with the field that is wrong, shown under that field
+- The send button is locked with a "Sending your request..." label while the request runs, so a double click sends one request
+- Controls are at least 44 px high. Stylesheet and scripts are versioned, and the update clears compiled templates and the combined CSS/JS cache
+
+### Fixed
+- The server's answers (missing product description, invalid e-mail, missing name, consent not given) were shown in English in every shop language; they are now translated in all nine languages
+
 ## 2.1.6
 
 ### New
@@ -17,11 +30,3 @@ _Only customer-relevant changes are listed. Internal refactoring, tests and hous
 
 ### New
 - The configuration page links to the free MEG Venture Updates module, which installs updates for this module in one click. The line is hidden once that module is installed
-
-## 2.1.4
-
-### Fixed
-- Admin quote and settings actions ignored GET. Toggle status, delete, and settings save now require `POST`. The Requests tab uses small POST forms instead of query-string links, so a crafted admin URL or browser prefetch cannot change or delete a request
-- Storefront link and image URLs are HTML-escaped in the quote form (and matching admin preview/dashboard URLs), so a merchant-saved `http(s)` value that contains a quote cannot break out of an `href`/`src` attribute
-- Quote submissions must be POST. A GET with `priceandorder_submit` is rejected
-- Visitor fields cannot inject mail headers or HTML. Single-line fields strip CR/LF/NUL; notification mail variables are HTML-escaped before send
