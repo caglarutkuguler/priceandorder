@@ -249,3 +249,14 @@ $_MODULE['<{priceandorder}prestashop>priceandorder_2831420e2c343c00fc80bb8b4634e
 $_MODULE['<{priceandorder}prestashop>priceandorder_9ffdb95250e26c7a6b468126ac7c75b0'] = 'Jak to działa';
 $_MODULE['<{priceandorder}prestashop>priceandorder_9f00567da5fd2427f268f4de64b46b54'] = 'Jesteś w kontekście Wszystkie sklepy lub grupy sklepów. Ustawienia zapisane tutaj stają się wartością domyślną dla każdego sklepu, który nie ma własnej wartości. Treści właściwe dla sklepu edytuje się po jednym sklepie naraz, dlatego najpierw wybierz jeden sklep w selektorze sklepów.';
 $_MODULE['<{priceandorder}prestashop>priceandorder_ea23be9efaae5b33818b90c52471157b'] = 'To działanie zmienia treści należące do jednego sklepu. Najpierw wybierz sklep w selektorze sklepów; nic nie zostało zapisane.';
+$_MODULE['<{priceandorder}prestashop>quoteform_9303c9bd4f8178680dc382adbfcd62af'] = 'To pole jest wymagane.';
+$_MODULE['<{priceandorder}prestashop>quoteform_7724076d0ccc93dbb00326dbedfeee14'] = 'Podaj prawidłowy numer telefonu.';
+$_MODULE['<{priceandorder}prestashop>quoteform_4272bb7c8d11de2e5840eb273d8d1553'] = 'Wybierz opcję.';
+$_MODULE['<{priceandorder}prestashop>quoteform_811723481ba2a6e389327dc8ca4852ef'] = 'Podaj prawidłowy adres e-mail.';
+$_MODULE['<{priceandorder}prestashop>quoteform_3bcf2f9ff620e72576bba9dadd0570fa'] = 'Podaj swoje imię i nazwisko.';
+$_MODULE['<{priceandorder}prestashop>quoteform_9b617757788e861ef5169f0a45e4b3ee'] = 'Opisz produkt, którego szukasz.';
+$_MODULE['<{priceandorder}prestashop>quoteform_b82ab677733feffaef7f3de0989a72de'] = 'Zaakceptuj regulamin i politykę prywatności, aby kontynuować.';
+$_MODULE['<{priceandorder}prestashop>quote_9b617757788e861ef5169f0a45e4b3ee'] = 'Opisz produkt, którego szukasz.';
+$_MODULE['<{priceandorder}prestashop>quote_811723481ba2a6e389327dc8ca4852ef'] = 'Podaj prawidłowy adres e-mail.';
+$_MODULE['<{priceandorder}prestashop>quote_3bcf2f9ff620e72576bba9dadd0570fa'] = 'Podaj swoje imię i nazwisko.';
+$_MODULE['<{priceandorder}prestashop>quote_b82ab677733feffaef7f3de0989a72de'] = 'Zaakceptuj regulamin i politykę prywatności, aby kontynuować.';

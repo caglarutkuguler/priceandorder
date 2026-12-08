@@ -13,11 +13,19 @@
         }
         alertBox.textContent = message;
         alertBox.hidden = false;
-        alertBox.className = 'po-alert ' + (isSuccess ? 'po-alert--success' : 'po-alert--error');
+        alertBox.className = 'po-alert alert ' + (isSuccess ? 'alert-success' : 'alert-danger');
+        alertBox.setAttribute('role', isSuccess ? 'status' : 'alert');
         alertBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     }
 
+    /* Field checks live in formcheck.js (window.poFormCheck): the message goes under
+       the field, is announced, and the focus moves to the first field to correct. */
+    var FC = window.poFormCheck || null;
+
     function handleSubmit(form) {
+        if (FC) {
+            FC.attach(form);
+        }
         form.addEventListener('submit', function (event) {
             event.preventDefault();
 
@@ -25,12 +33,23 @@
             var submitButton = form.querySelector('.po-submit');
             var i18n = window.priceandorderI18n || {};
             var separator = form.action.indexOf('?') === -1 ? '?' : '&';
+            var alertBox = root ? root.querySelector('[data-po-alert]') : null;
 
-            if (submitButton) {
-                submitButton.disabled = true;
+            if (alertBox) {
+                alertBox.hidden = true;
             }
-            if (root) {
-                showAlert(root, i18n.sending || 'Sending...', true);
+            if (FC && !FC.validate(form)) {
+                return;
+            }
+            if (FC) {
+                if (!FC.lock(submitButton, i18n.sending || 'Sending...')) {
+                    return;
+                }
+            } else if (submitButton) {
+                if (submitButton.disabled) {
+                    return;
+                }
+                submitButton.disabled = true;
             }
 
             fetch(form.action + separator + 'ajax=1', {
@@ -45,9 +64,18 @@
                     if (!root) {
                         return;
                     }
+                    if (!data.success && data.errors && FC) {
+                        var rest = FC.showErrors(form, data.errors);
+                        if (!rest.length) {
+                            return;
+                        }
+                    }
                     showAlert(root, data.message, !!data.success);
                     if (data.success) {
                         form.reset();
+                        if (FC) {
+                            FC.clearAll(form);
+                        }
                     }
                 })
                 .catch(function () {
@@ -56,7 +84,9 @@
                     }
                 })
                 .finally(function () {
-                    if (submitButton) {
+                    if (FC) {
+                        FC.unlock(submitButton);
+                    } else if (submitButton) {
                         submitButton.disabled = false;
                     }
                 });
@@ -76,7 +106,7 @@
         function open() {
             lastFocused = document.activeElement;
             modal.hidden = false;
-            var firstField = modal.querySelector('textarea, input');
+            var firstField = modal.querySelector('textarea, input:not([type="hidden"]):not([tabindex="-1"])');
             if (firstField) {
                 firstField.focus();
             }

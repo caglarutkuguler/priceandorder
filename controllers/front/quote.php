@@ -97,7 +97,7 @@ class PriceandorderQuoteModuleFrontController extends ModuleFrontController
 
         $product = $this->cleanField('product', 2000);
         if ($product === '') {
-            return ['success' => false, 'message' => $this->poText('Please describe the product you are looking for.')];
+            return $this->fieldError('product', $this->poText('Please describe the product you are looking for.'));
         }
 
         $customer = $this->context->customer;
@@ -112,15 +112,15 @@ class PriceandorderQuoteModuleFrontController extends ModuleFrontController
         }
 
         if (!Validate::isEmail($email)) {
-            return ['success' => false, 'message' => $this->poText('Please enter a valid e-mail address.')];
+            return $this->fieldError('email', $this->poText('Please enter a valid e-mail address.'));
         }
 
         if (!$isLogged && $settings->show_name && $customerName === '') {
-            return ['success' => false, 'message' => $this->poText('Please enter your name.')];
+            return $this->fieldError('customer_name', $this->poText('Please enter your name.'));
         }
 
         if (!Tools::getValue('priceandorder_consent')) {
-            return ['success' => false, 'message' => $this->poText('Please accept the Terms & Privacy Policy to continue.')];
+            return $this->fieldError('priceandorder_consent', $this->poText('Please accept the Terms & Privacy Policy to continue.'));
         }
 
         $quote = new PriceandorderQuoteClass();
@@ -234,6 +234,15 @@ class PriceandorderQuoteModuleFrontController extends ModuleFrontController
     private function mailEscape($value)
     {
         return htmlspecialchars((string) $value, ENT_QUOTES, 'UTF-8');
+    }
+
+    /**
+     * A refused field: the message is shown under that field by front.js
+     * ("errors" keyed by field name); "message" keeps the no-JavaScript fallback.
+     */
+    private function fieldError($field, $message)
+    {
+        return ['success' => false, 'message' => $message, 'errors' => [$field => $message]];
     }
 
     private function poText($string)

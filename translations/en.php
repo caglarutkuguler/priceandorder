@@ -247,3 +247,14 @@ $_MODULE['<{priceandorder}prestashop>priceandorder_2831420e2c343c00fc80bb8b4634e
 $_MODULE['<{priceandorder}prestashop>priceandorder_9ffdb95250e26c7a6b468126ac7c75b0'] = 'How it works';
 $_MODULE['<{priceandorder}prestashop>priceandorder_9f00567da5fd2427f268f4de64b46b54'] = 'You are in the All shops or a shop group context. Settings saved here become the default for every shop that has no value of its own. Per-shop content is edited one shop at a time, so pick a single shop in the shop selector first.';
 $_MODULE['<{priceandorder}prestashop>priceandorder_ea23be9efaae5b33818b90c52471157b'] = 'This action changes content that belongs to a single shop. Pick one shop in the shop selector first; nothing was saved.';
+$_MODULE['<{priceandorder}prestashop>quoteform_9303c9bd4f8178680dc382adbfcd62af'] = 'This field is required.';
+$_MODULE['<{priceandorder}prestashop>quoteform_7724076d0ccc93dbb00326dbedfeee14'] = 'Please enter a valid phone number.';
+$_MODULE['<{priceandorder}prestashop>quoteform_4272bb7c8d11de2e5840eb273d8d1553'] = 'Please select an option.';
+$_MODULE['<{priceandorder}prestashop>quoteform_811723481ba2a6e389327dc8ca4852ef'] = 'Please enter a valid e-mail address.';
+$_MODULE['<{priceandorder}prestashop>quoteform_3bcf2f9ff620e72576bba9dadd0570fa'] = 'Please enter your name.';
+$_MODULE['<{priceandorder}prestashop>quoteform_9b617757788e861ef5169f0a45e4b3ee'] = 'Please describe the product you are looking for.';
+$_MODULE['<{priceandorder}prestashop>quoteform_b82ab677733feffaef7f3de0989a72de'] = 'Please accept the Terms & Privacy Policy to continue.';
+$_MODULE['<{priceandorder}prestashop>quote_9b617757788e861ef5169f0a45e4b3ee'] = 'Please describe the product you are looking for.';
+$_MODULE['<{priceandorder}prestashop>quote_811723481ba2a6e389327dc8ca4852ef'] = 'Please enter a valid e-mail address.';
+$_MODULE['<{priceandorder}prestashop>quote_3bcf2f9ff620e72576bba9dadd0570fa'] = 'Please enter your name.';
+$_MODULE['<{priceandorder}prestashop>quote_b82ab677733feffaef7f3de0989a72de'] = 'Please accept the Terms & Privacy Policy to continue.';

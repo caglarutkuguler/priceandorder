@@ -3,7 +3,7 @@
 * @copyright 2007-2026 MEG Venture & Consulting Ltd.
 * @license   https://opensource.org/licenses/MIT MIT License
 *}
-<button type="button" class="po-fab" data-po-open aria-haspopup="dialog" aria-controls="po-modal">
+<button type="button" class="po-fab btn btn-primary" data-po-open aria-haspopup="dialog" aria-controls="po-modal">
     <span class="po-fab-icon" aria-hidden="true">&#128172;</span>
     <span class="po-fab-label">{l s='Ask for a quote' mod='priceandorder'}</span>
 </button>

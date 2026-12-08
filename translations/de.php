@@ -249,3 +249,14 @@ $_MODULE['<{priceandorder}prestashop>priceandorder_2831420e2c343c00fc80bb8b4634e
 $_MODULE['<{priceandorder}prestashop>priceandorder_9ffdb95250e26c7a6b468126ac7c75b0'] = 'So funktioniert’s';
 $_MODULE['<{priceandorder}prestashop>priceandorder_9f00567da5fd2427f268f4de64b46b54'] = 'Sie befinden sich im Kontext Alle Shops oder einer Shop-Gruppe. Hier gespeicherte Einstellungen werden zum Standard für jeden Shop ohne eigenen Wert. Shop-spezifische Inhalte werden jeweils für einen Shop bearbeitet. Wählen Sie daher zuerst im Shop-Auswahlfeld einen einzelnen Shop.';
 $_MODULE['<{priceandorder}prestashop>priceandorder_ea23be9efaae5b33818b90c52471157b'] = 'Diese Aktion ändert Inhalte, die zu einem einzelnen Shop gehören. Wählen Sie zuerst im Shop-Auswahlfeld einen Shop aus; es wurde nichts gespeichert.';
+$_MODULE['<{priceandorder}prestashop>quoteform_9303c9bd4f8178680dc382adbfcd62af'] = 'Dieses Feld ist erforderlich.';
+$_MODULE['<{priceandorder}prestashop>quoteform_7724076d0ccc93dbb00326dbedfeee14'] = 'Bitte geben Sie eine gültige Telefonnummer ein.';
+$_MODULE['<{priceandorder}prestashop>quoteform_4272bb7c8d11de2e5840eb273d8d1553'] = 'Bitte wählen Sie eine Option.';
+$_MODULE['<{priceandorder}prestashop>quoteform_811723481ba2a6e389327dc8ca4852ef'] = 'Bitte geben Sie eine gültige E-Mail-Adresse ein.';
+$_MODULE['<{priceandorder}prestashop>quoteform_3bcf2f9ff620e72576bba9dadd0570fa'] = 'Bitte geben Sie Ihren Namen ein.';
+$_MODULE['<{priceandorder}prestashop>quoteform_9b617757788e861ef5169f0a45e4b3ee'] = 'Bitte beschreiben Sie das gesuchte Produkt.';
+$_MODULE['<{priceandorder}prestashop>quoteform_b82ab677733feffaef7f3de0989a72de'] = 'Bitte akzeptieren Sie die AGB und die Datenschutzerklärung, um fortzufahren.';
+$_MODULE['<{priceandorder}prestashop>quote_9b617757788e861ef5169f0a45e4b3ee'] = 'Bitte beschreiben Sie das gesuchte Produkt.';
+$_MODULE['<{priceandorder}prestashop>quote_811723481ba2a6e389327dc8ca4852ef'] = 'Bitte geben Sie eine gültige E-Mail-Adresse ein.';
+$_MODULE['<{priceandorder}prestashop>quote_3bcf2f9ff620e72576bba9dadd0570fa'] = 'Bitte geben Sie Ihren Namen ein.';
+$_MODULE['<{priceandorder}prestashop>quote_b82ab677733feffaef7f3de0989a72de'] = 'Bitte akzeptieren Sie die AGB und die Datenschutzerklärung, um fortzufahren.';

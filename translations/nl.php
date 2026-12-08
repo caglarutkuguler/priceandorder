@@ -249,3 +249,14 @@ $_MODULE['<{priceandorder}prestashop>priceandorder_2831420e2c343c00fc80bb8b4634e
 $_MODULE['<{priceandorder}prestashop>priceandorder_9ffdb95250e26c7a6b468126ac7c75b0'] = 'Zo werkt het';
 $_MODULE['<{priceandorder}prestashop>priceandorder_9f00567da5fd2427f268f4de64b46b54'] = 'U bevindt zich in de context Alle winkels of een winkelgroep. Instellingen die hier worden opgeslagen, worden de standaardwaarde voor elke winkel zonder eigen waarde. Winkelspecifieke inhoud wordt per winkel bewerkt, dus kies eerst één winkel in de winkelkiezer.';
 $_MODULE['<{priceandorder}prestashop>priceandorder_ea23be9efaae5b33818b90c52471157b'] = 'Deze actie wijzigt inhoud die bij één winkel hoort. Kies eerst een winkel in de winkelkiezer; er is niets opgeslagen.';
+$_MODULE['<{priceandorder}prestashop>quoteform_9303c9bd4f8178680dc382adbfcd62af'] = 'Dit veld is verplicht.';
+$_MODULE['<{priceandorder}prestashop>quoteform_7724076d0ccc93dbb00326dbedfeee14'] = 'Voer een geldig telefoonnummer in.';
+$_MODULE['<{priceandorder}prestashop>quoteform_4272bb7c8d11de2e5840eb273d8d1553'] = 'Kies een optie.';
+$_MODULE['<{priceandorder}prestashop>quoteform_811723481ba2a6e389327dc8ca4852ef'] = 'Voer een geldig e-mailadres in.';
+$_MODULE['<{priceandorder}prestashop>quoteform_3bcf2f9ff620e72576bba9dadd0570fa'] = 'Voer uw naam in.';
+$_MODULE['<{priceandorder}prestashop>quoteform_9b617757788e861ef5169f0a45e4b3ee'] = 'Beschrijf het product dat u zoekt.';
+$_MODULE['<{priceandorder}prestashop>quoteform_b82ab677733feffaef7f3de0989a72de'] = 'Accepteer de voorwaarden en het privacybeleid om verder te gaan.';
+$_MODULE['<{priceandorder}prestashop>quote_9b617757788e861ef5169f0a45e4b3ee'] = 'Beschrijf het product dat u zoekt.';
+$_MODULE['<{priceandorder}prestashop>quote_811723481ba2a6e389327dc8ca4852ef'] = 'Voer een geldig e-mailadres in.';
+$_MODULE['<{priceandorder}prestashop>quote_3bcf2f9ff620e72576bba9dadd0570fa'] = 'Voer uw naam in.';
+$_MODULE['<{priceandorder}prestashop>quote_b82ab677733feffaef7f3de0989a72de'] = 'Accepteer de voorwaarden en het privacybeleid om verder te gaan.';

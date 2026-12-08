@@ -249,3 +249,14 @@ $_MODULE['<{priceandorder}prestashop>priceandorder_2831420e2c343c00fc80bb8b4634e
 $_MODULE['<{priceandorder}prestashop>priceandorder_9ffdb95250e26c7a6b468126ac7c75b0'] = 'Comment ça marche';
 $_MODULE['<{priceandorder}prestashop>priceandorder_9f00567da5fd2427f268f4de64b46b54'] = 'Vous êtes dans le contexte Toutes les boutiques ou dans celui d\'un groupe de boutiques. Les réglages enregistrés ici deviennent la valeur par défaut de chaque boutique qui n\'a pas de valeur propre. Le contenu propre à une boutique se modifie une boutique à la fois : choisissez d\'abord une seule boutique dans le sélecteur de boutiques.';
 $_MODULE['<{priceandorder}prestashop>priceandorder_ea23be9efaae5b33818b90c52471157b'] = 'Cette action modifie un contenu propre à une seule boutique. Choisissez d\'abord une boutique dans le sélecteur de boutiques ; rien n\'a été enregistré.';
+$_MODULE['<{priceandorder}prestashop>quoteform_9303c9bd4f8178680dc382adbfcd62af'] = 'Ce champ est obligatoire.';
+$_MODULE['<{priceandorder}prestashop>quoteform_7724076d0ccc93dbb00326dbedfeee14'] = 'Veuillez saisir un numéro de téléphone valide.';
+$_MODULE['<{priceandorder}prestashop>quoteform_4272bb7c8d11de2e5840eb273d8d1553'] = 'Veuillez choisir une option.';
+$_MODULE['<{priceandorder}prestashop>quoteform_811723481ba2a6e389327dc8ca4852ef'] = 'Veuillez saisir une adresse e-mail valide.';
+$_MODULE['<{priceandorder}prestashop>quoteform_3bcf2f9ff620e72576bba9dadd0570fa'] = 'Veuillez saisir votre nom.';
+$_MODULE['<{priceandorder}prestashop>quoteform_9b617757788e861ef5169f0a45e4b3ee'] = 'Veuillez décrire le produit que vous recherchez.';
+$_MODULE['<{priceandorder}prestashop>quoteform_b82ab677733feffaef7f3de0989a72de'] = 'Veuillez accepter les conditions et la politique de confidentialité pour continuer.';
+$_MODULE['<{priceandorder}prestashop>quote_9b617757788e861ef5169f0a45e4b3ee'] = 'Veuillez décrire le produit que vous recherchez.';
+$_MODULE['<{priceandorder}prestashop>quote_811723481ba2a6e389327dc8ca4852ef'] = 'Veuillez saisir une adresse e-mail valide.';
+$_MODULE['<{priceandorder}prestashop>quote_3bcf2f9ff620e72576bba9dadd0570fa'] = 'Veuillez saisir votre nom.';
+$_MODULE['<{priceandorder}prestashop>quote_b82ab677733feffaef7f3de0989a72de'] = 'Veuillez accepter les conditions et la politique de confidentialité pour continuer.';

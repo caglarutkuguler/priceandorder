@@ -249,3 +249,14 @@ $_MODULE['<{priceandorder}prestashop>priceandorder_2831420e2c343c00fc80bb8b4634e
 $_MODULE['<{priceandorder}prestashop>priceandorder_9ffdb95250e26c7a6b468126ac7c75b0'] = 'Nasıl çalışır';
 $_MODULE['<{priceandorder}prestashop>priceandorder_9f00567da5fd2427f268f4de64b46b54'] = 'Tüm mağazalar veya bir mağaza grubu bağlamındasınız. Burada kaydedilen ayarlar, kendi değeri olmayan her mağaza için varsayılan olur. Mağazaya özel içerik her seferinde tek bir mağaza için düzenlenir; bu yüzden önce mağaza seçiciden tek bir mağaza seçin.';
 $_MODULE['<{priceandorder}prestashop>priceandorder_ea23be9efaae5b33818b90c52471157b'] = 'Bu işlem tek bir mağazaya ait içeriği değiştirir. Önce mağaza seçiciden tek bir mağaza seçin; hiçbir şey kaydedilmedi.';
+$_MODULE['<{priceandorder}prestashop>quoteform_9303c9bd4f8178680dc382adbfcd62af'] = 'Bu alan zorunludur.';
+$_MODULE['<{priceandorder}prestashop>quoteform_7724076d0ccc93dbb00326dbedfeee14'] = 'Lütfen geçerli bir telefon numarası girin.';
+$_MODULE['<{priceandorder}prestashop>quoteform_4272bb7c8d11de2e5840eb273d8d1553'] = 'Lütfen bir seçenek belirleyin.';
+$_MODULE['<{priceandorder}prestashop>quoteform_811723481ba2a6e389327dc8ca4852ef'] = 'Lütfen geçerli bir e-posta adresi girin.';
+$_MODULE['<{priceandorder}prestashop>quoteform_3bcf2f9ff620e72576bba9dadd0570fa'] = 'Lütfen adınızı girin.';
+$_MODULE['<{priceandorder}prestashop>quoteform_9b617757788e861ef5169f0a45e4b3ee'] = 'Lütfen aradığınız ürünü tarif edin.';
+$_MODULE['<{priceandorder}prestashop>quoteform_b82ab677733feffaef7f3de0989a72de'] = 'Devam etmek için lütfen Şartlar ve Gizlilik Politikası\'nı kabul edin.';
+$_MODULE['<{priceandorder}prestashop>quote_9b617757788e861ef5169f0a45e4b3ee'] = 'Lütfen aradığınız ürünü tarif edin.';
+$_MODULE['<{priceandorder}prestashop>quote_811723481ba2a6e389327dc8ca4852ef'] = 'Lütfen geçerli bir e-posta adresi girin.';
+$_MODULE['<{priceandorder}prestashop>quote_3bcf2f9ff620e72576bba9dadd0570fa'] = 'Lütfen adınızı girin.';
+$_MODULE['<{priceandorder}prestashop>quote_b82ab677733feffaef7f3de0989a72de'] = 'Devam etmek için lütfen Şartlar ve Gizlilik Politikası\'nı kabul edin.';

@@ -93,7 +93,7 @@ $h->run(function ($in) {
 ok(Shop::getContext() == Shop::CONTEXT_ALL && Shop::getContextShopID() === null && Shop::getContextShopGroupID() === null, 'All shops context restored');
 
 echo "\n2) Module source\n";
-ok(preg_match("/version = '2\\.1\\.6'/", $src) === 1, 'version is 2.1.6');
+ok(preg_match("/version = '2\\.1\\.7'/", $src) === 1, 'version is 2.1.7');
 ok(substr_count($src, 'Shop::setContext(Shop::CONTEXT_ALL)') === 2, 'setContext(CONTEXT_ALL) appears only in the switch and the restore helpers');
 ok(preg_match('/function ensureUpToDate\(\)\n    \{\n        \$previousContext = Shop::isFeatureActive\(\) \? \$this->switchToAllShopsContext\(\) : null;\n        try \{\n            \$this->reassertHooksAndSchema\(\);\n        \} finally \{\n            if \(\$previousContext !== null\) \{\n                \$this->restoreShopContext\(\$previousContext\);/', $src) === 1, 'ensureUpToDate restores in finally, only when it switched');
 ok(preg_match('/public function install\(\).*?try \{\n            return \$this->runInstall\(\);\n        \} finally \{\n            if \(\$previousContext !== null\) \{\n                \$this->restoreShopContext/s', $src) === 1, 'install restores in finally');

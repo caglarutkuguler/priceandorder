@@ -29,7 +29,7 @@ class Priceandorder extends Module
     {
         $this->name = 'priceandorder';
         $this->tab = 'pricing_promotion';
-        $this->version = '2.1.6';
+        $this->version = '2.1.7';
         $this->author = 'MEG Venture';
         $this->need_instance = 0;
         $this->bootstrap = true;
@@ -341,11 +341,18 @@ class Priceandorder extends Module
     {
         $this->context->controller->registerStylesheet(
             'priceandorder-front',
-            'modules/' . $this->name . '/views/css/front.css'
+            'modules/' . $this->name . '/views/css/front.css',
+            ['media' => 'all', 'priority' => 150, 'version' => $this->version]
+        );
+        $this->context->controller->registerJavascript(
+            'priceandorder-formcheck',
+            'modules/' . $this->name . '/views/js/formcheck.js',
+            ['position' => 'bottom', 'priority' => 149, 'version' => $this->version]
         );
         $this->context->controller->registerJavascript(
             'priceandorder-front',
-            'modules/' . $this->name . '/views/js/front.js'
+            'modules/' . $this->name . '/views/js/front.js',
+            ['position' => 'bottom', 'priority' => 150, 'version' => $this->version]
         );
 
         Media::addJsDef([
