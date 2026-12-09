@@ -1,6 +1,6 @@
 # Quote Request Pro - Ask For a Custom Price
 
-**Version:** 2.1.6
+**Version:** 2.1.7
 
 *(module technical name: `priceandorder`, formerly "Price and Order - Column Quote Form")*
 
